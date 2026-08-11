@@ -1,15 +1,13 @@
 {
-  "name": "backend",
+  "name": "car-service-booking-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "description": "Car Service Booking System Backend",
+  "main": "server.js",
   "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
   "dependencies": {
     "@supabase/supabase-js": "^2.112.2",
     "cors": "^2.8.6",
